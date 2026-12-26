@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>شهادة إتمام — المستوى الثاني | بصمة</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+@media print{
+  .topbar,.nav,.foot,.no-print{display:none!important}
+  body{background:#fff;color:#0A1A2C}
+  .cert{border-color:#A67C33;background:#fff}
+  .cert .k,.cert .nm{color:#A67C33}
+  .cert .crs,.cert .sig{color:#0A1A2C}
+  .cert .meta,.cert .sig i{color:#5A6B7C}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap in">
+  <span>منصة بصمة لتعليم الأعاجم (غير الناطقين باللغة العربية)</span>
+  <div class="langs">
+    <a class="on" href="index.html">العربية</a><span>·</span>
+    <a href="#">English</a><span>·</span>
+    <a href="#">Français</a><span>·</span>
+    <a href="#">Türkçe</a><span>·</span>
+    <a href="#">Bahasa</a>
+  </div>
+</div></div>
+
+<header class="nav"><div class="wrap in">
+  <a class="brand" href="index.html">
+    <span class="mark">ب</span>
+    <span><span class="w">بصمة | BASMA</span><span class="s">Arabic for Non-Native Speakers</span></span>
+  </a>
+  <nav class="links"><a href="index.html">الرئيسية</a><a href="course.html">المسارات</a><a href="lesson.html">الدرس</a></nav>
+  <div class="cta">
+    <button class="btn btn-ghost btn-sm no-print" onclick="window.print()">طباعة / PDF</button>
+    <a class="btn btn-primary btn-sm" href="course.html">الدورة</a>
+  </div>
+</div></header>
+
+<div class="wrap certwrap">
+  <div class="card" id="askName" style="margin-bottom:18px">
+    <div class="h"><b>اسم المتعلّم</b><span>يظهر على الشهادة</span></div>
+    <form id="nameForm" style="padding:16px;display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end">
+      <div class="field" style="flex:1;min-width:240px;margin:0">
+        <label for="nm">اكتب اسمك كما تريده على الشهادة</label>
+        <input id="nm" name="nm" placeholder="اكتب اسمك هنا" required>
+      </div>
+      <button class="btn btn-primary" type="submit">أظهر الشهادة</button>
+    </form>
+  </div>
+
+  <div class="cert" id="cert">
+    <h2>شهادة إتمام المستوى</h2>
+    <div class="nm" id="certName">—</div>
+    <div class="crs">القرآن الكريم والتجويد — المستوى الثاني</div>
+    <div class="meta">لإتمامه ٢٤ درسًا مصوَّرًا، مع تمرين لكل درس، والتقييم النهائي.</div>
+    <div class="meta">تاريخ الإصدار: <span id="certDate"></span></div>
+    <div class="sig">
+      <span class="av">MW</span>
+      <span style="text-align:start"><b>د. محمد وائل</b><i>مؤلف الدورة</i></span>
+    </div>
+  </div>
+
+  <div class="note no-print" style="text-align:center;margin-top:16px">هذه شهادة عرض. في النسخة الحقيقية تُصدر بعد إتمام الدروس الـ٢٤ والتقييم النهائي، وتُحمَّل PDF.</div>
+</div>
+
+<footer class="foot no-print"><div class="wrap in">
+  <div>
+    <a class="brand" href="index.html" style="margin-bottom:12px">
+      <span class="mark">ب</span>
+      <span><span class="w">بصمة | BASMA</span><span class="s">Arabic for Non-Native Speakers</span></span>
+    </a>
+    <p>دورات عربية وقرآنية للمتعلّمين الذين لا يتحدثون العربية بعد — وللأهل الذين يتابعون.</p>
+    <div class="langs"><span>العربية</span><span>English</span><span>Français</span><span>Türkçe</span><span>Bahasa</span></div>
+  </div>
+  <div>
+    <a href="course.html">تأسيس القراءة والكتابة</a>
+    <a href="course.html">القرآن والتجويد</a>
+    <a href="course.html">العربية الفصحى</a>
+    <a href="course.html">الدراسات الإسلامية للأطفال</a>
+  </div>
+  <div>
+    <a href="index.html#how">كيف تعمل</a>
+    <a href="course.html">الأسعار</a>
+    <a href="#">لأولياء الأمور</a>
+    <a href="#">تواصل معنا</a>
+  </div>
+  <div class="copy">© ٢٠٢٦ منصة بصمة لتعليم الأعاجم (غير الناطقين باللغة العربية). جميع الحقوق محفوظة.</div>
+</div></footer>
+
+<script src="app.js"></script>
+<script>BASMA.certificate();</script>
+</body>
+</html>

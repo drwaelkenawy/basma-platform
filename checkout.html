@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>إتمام الشراء | بصمة</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="topbar"><div class="wrap in">
+  <span>منصة بصمة لتعليم الأعاجم (غير الناطقين باللغة العربية)</span>
+  <div class="langs">
+    <a class="on" href="index.html">العربية</a><span>·</span>
+    <a href="#">English</a><span>·</span>
+    <a href="#">Français</a><span>·</span>
+    <a href="#">Türkçe</a><span>·</span>
+    <a href="#">Bahasa</a>
+  </div>
+</div></div>
+
+<header class="nav"><div class="wrap in">
+  <a class="brand" href="index.html">
+    <span class="mark">ب</span>
+    <span><span class="w">بصمة | BASMA</span><span class="s">Arabic for Non-Native Speakers</span></span>
+  </a>
+  <nav class="links"><a href="index.html">الرئيسية</a><a href="course.html">المسارات</a><a href="lesson.html">الدرس الأول</a></nav>
+  <div class="cta"><a class="btn btn-ghost btn-sm" href="course.html">رجوع للدورة</a></div>
+</div></header>
+
+<div class="wrap crumb"><a href="index.html">الرئيسية</a> · <a href="course.html">القرآن والتجويد — المستوى الثاني</a> · إتمام الشراء</div>
+
+<div class="wrap co" id="co">
+  <div>
+    <div class="card">
+      <div class="h"><b>بياناتك</b><span>تُستخدم على الشهادة</span></div>
+      <form id="payForm" style="padding:18px">
+        <div class="field"><label for="n1">الاسم الكامل (كما تريده على الشهادة)</label><input id="n1" name="name" required autocomplete="name" placeholder="مثال: أحمد عبد الله"></div>
+        <div class="field"><label for="n2">البريد الإلكتروني</label><input id="n2" name="email" type="email" required autocomplete="email" placeholder="name@example.com" dir="ltr"></div>
+        <div class="field"><label for="n3">البلد</label>
+          <select id="n3" name="country">
+            <option>مصر</option><option>السعودية</option><option>الإمارات</option><option>المغرب</option><option>تركيا</option><option>ماليزيا</option><option>أخرى</option>
+          </select>
+        </div>
+        <button class="btn btn-primary btn-block" type="submit">تأكيد الطلب</button>
+        <div class="note">هذه نسخة تجريبية للعرض: لا يتم أي دفع، ولا تُرسل بياناتك إلى أي سيرفر — الاسم يُحفظ في متصفحك فقط ليظهر على الشهادة.</div>
+      </form>
+    </div>
+  </div>
+  <div>
+    <div class="card sum" id="sum"></div>
+    <div class="note" style="padding:0 4px">الدفع هيتم عند الإطلاق.</div>
+  </div>
+</div>
+
+<div class="wrap" id="done" style="display:none;padding:40px 0 70px">
+  <div class="card" style="max-width:620px;margin:0 auto">
+    <div class="success">
+      <div class="ok">✓</div>
+      <div style="font-size:20px;font-weight:800;margin-bottom:8px">تم تسجيل طلبك، <span id="doneName"></span></div>
+      <p style="color:var(--muted);font-size:14px;line-height:1.9">في النسخة الحقيقية ستستلم هنا رسالة تأكيد على بريدك، ويُفتح لك المنهج كاملًا. في هذا العرض يمكنك المتابعة إلى الشهادة لترى اسمك عليها.</p>
+      <div style="display:flex;gap:10px;justify-content:center;margin-top:18px;flex-wrap:wrap">
+        <a class="btn btn-primary btn-sm" href="certificate.html">اعرض الشهادة</a>
+        <a class="btn btn-ghost btn-sm" href="lesson.html">ارجع للدرس</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="foot"><div class="wrap in">
+  <div>
+    <a class="brand" href="index.html" style="margin-bottom:12px">
+      <span class="mark">ب</span>
+      <span><span class="w">بصمة | BASMA</span><span class="s">Arabic for Non-Native Speakers</span></span>
+    </a>
+    <p>دورات عربية وقرآنية للمتعلّمين الذين لا يتحدثون العربية بعد — وللأهل الذين يتابعون.</p>
+    <div class="langs"><span>العربية</span><span>English</span><span>Français</span><span>Türkçe</span><span>Bahasa</span></div>
+  </div>
+  <div>
+    <a href="course.html">تأسيس القراءة والكتابة</a>
+    <a href="course.html">القرآن والتجويد</a>
+    <a href="course.html">العربية الفصحى</a>
+    <a href="course.html">الدراسات الإسلامية للأطفال</a>
+  </div>
+  <div>
+    <a href="index.html#how">كيف تعمل</a>
+    <a href="course.html">الأسعار</a>
+    <a href="#">لأولياء الأمور</a>
+    <a href="#">تواصل معنا</a>
+  </div>
+  <div class="copy">© ٢٠٢٦ منصة بصمة لتعليم الأعاجم (غير الناطقين باللغة العربية). جميع الحقوق محفوظة.</div>
+</div></footer>
+
+<script src="app.js"></script>
+<script>BASMA.checkout();</script>
+</body>
+</html>
