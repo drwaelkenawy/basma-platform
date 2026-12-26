@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Certificate of completion | BASMA</title>
+<link rel="stylesheet" href="styles.css">
+<script src="lang.js"></script>
+</head>
+<body>
+
+<div class="topbar no-print"><div class="wrap in">
+  <span>BASMA — Arabic for Non-Native Speakers</span>
+  <div class="langs">
+    <a href="certificate.html" data-lang="ar">العربية</a><span>·</span>
+    <a href="certificate-en.html" data-lang="en">English</a>
+  </div>
+</div></div>
+
+<header class="nav no-print"><div class="wrap in">
+  <a class="brand" href="index-en.html">
+    <span class="mark">ب</span>
+    <span><span class="w">بصمة | BASMA</span><span class="s">Arabic for Non-Native Speakers</span></span>
+  </a>
+  <nav class="links"><a href="index-en.html">Home</a><a href="course-en.html">Courses</a><a href="lesson-en.html">Lesson</a></nav>
+  <div class="cta">
+    <button class="btn btn-ghost btn-sm no-print" onclick="window.print()">Print / PDF</button>
+    <a class="btn btn-primary btn-sm" href="course-en.html">The course</a>
+  </div>
+</div></header>
+
+<div class="wrap certwrap">
+  <div class="card" id="askName" style="margin-bottom:18px">
+    <div class="h"><b>Learner name</b><span>Appears on the certificate</span></div>
+    <form id="nameForm" style="padding:16px;display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end">
+      <div class="field" style="flex:1;min-width:240px;margin:0">
+        <label for="nm">Type the name you want on the certificate</label>
+        <input id="nm" name="nm" placeholder="Type your name here" required>
+      </div>
+      <button class="btn btn-primary" type="submit">Show the certificate</button>
+    </form>
+  </div>
+
+  <div class="cert" id="cert">
+    <h2>Certificate of completion</h2>
+    <div class="nm" id="certName">Learner name</div>
+    <div class="crs">Qur’an &amp; Tajweed — Level 2</div>
+    <div class="meta">for completing 24 filmed lessons, with an exercise after each one, and the final assessment.</div>
+    <div class="meta">Issued on: <span id="certDate"></span></div>
+    <div class="sig">
+      <span class="av">MW</span>
+      <span style="text-align:start"><b>Dr. Mohamed Wael</b><i>Course author</i></span>
+    </div>
+  </div>
+
+  <div class="note no-print" style="text-align:center;margin-top:16px">This is a sample certificate. In the real version it is issued after all 24 lessons and the final assessment, and can be downloaded as a PDF.</div>
+</div>
+
+<footer class="foot no-print"><div class="wrap in">
+  <div>
+    <a class="brand" href="index-en.html" style="margin-bottom:12px">
+      <span class="mark">ب</span>
+      <span><span class="w">بصمة | BASMA</span><span class="s">Arabic for Non-Native Speakers</span></span>
+    </a>
+    <p>Arabic and Qur’anic courses for learners who don’t speak Arabic yet — and for the parents who follow along.</p>
+    <div class="langs">
+      <a href="certificate.html" data-lang="ar">العربية</a><span>·</span>
+      <a href="certificate-en.html" data-lang="en">English</a>
+    </div>
+  </div>
+  <div>
+    <a href="course-en.html">Reading Foundation</a>
+    <a href="course-en.html">Qur’an &amp; Tajweed</a>
+    <a href="course-en.html">Modern Standard Arabic</a>
+    <a href="course-en.html">Islamic Studies for Kids</a>
+  </div>
+  <div>
+    <a href="index-en.html#how">How it works</a>
+    <a href="course-en.html">Pricing</a>
+    <a href="#">For parents</a>
+    <a href="#">Contact us</a>
+  </div>
+  <div class="copy">© 2026 BASMA — Arabic for Non-Native Speakers. All rights reserved.</div>
+</div></footer>
+
+<script src="app.js"></script>
+</body>
+</html>

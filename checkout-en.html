@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Checkout | BASMA</title>
+<link rel="stylesheet" href="styles.css">
+<script src="lang.js"></script>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap in">
+  <span>BASMA — Arabic for Non-Native Speakers</span>
+  <div class="langs">
+    <a href="checkout.html" data-lang="ar">العربية</a><span>·</span>
+    <a href="checkout-en.html" data-lang="en">English</a>
+  </div>
+</div></div>
+
+<header class="nav"><div class="wrap in">
+  <a class="brand" href="index-en.html">
+    <span class="mark">ب</span>
+    <span><span class="w">بصمة | BASMA</span><span class="s">Arabic for Non-Native Speakers</span></span>
+  </a>
+  <nav class="links"><a href="index-en.html">Home</a><a href="course-en.html">Courses</a><a href="lesson-en.html">First lesson</a></nav>
+  <div class="cta"><a class="btn btn-ghost btn-sm" href="course-en.html">Back to the course</a></div>
+</div></header>
+
+<div class="wrap crumb"><a href="index-en.html">Home</a> · <a href="course-en.html">Qur’an &amp; Tajweed — Level 2</a> · Checkout</div>
+
+<div class="wrap co" id="co">
+  <div>
+    <div class="card">
+      <div class="h"><b>Your details</b><span>Used on the certificate</span></div>
+      <form id="payForm" style="padding:18px">
+        <div class="field"><label for="n1">Full name (as you want it on the certificate)</label><input id="n1" name="name" required autocomplete="name" placeholder="For example: Ahmed Abdullah"></div>
+        <div class="field"><label for="n2">Email</label><input id="n2" name="email" type="email" required autocomplete="email" placeholder="name@example.com" dir="ltr"></div>
+        <div class="field"><label for="n3">Country</label>
+          <select id="n3" name="country">
+            <option>Egypt</option><option>Saudi Arabia</option><option>United Arab Emirates</option><option>Morocco</option><option>Türkiye</option><option>Malaysia</option><option>Other</option>
+          </select>
+        </div>
+        <button class="btn btn-primary btn-block" type="submit">Confirm the order</button>
+        <div class="note">This is a demo version: no payment is taken and nothing is sent to a server — the name is kept in your browser only, so it can appear on the certificate.</div>
+      </form>
+    </div>
+  </div>
+  <div>
+    <div class="card sum" id="sum"></div>
+    <div class="note" style="padding:0 4px">Payment will be enabled at launch.</div>
+  </div>
+</div>
+
+<div class="wrap" id="done" style="display:none;padding:40px 0 70px">
+  <div class="card" style="max-width:620px;margin:0 auto">
+    <div class="success">
+      <div class="ok">✓</div>
+      <div style="font-size:20px;font-weight:800;margin-bottom:8px">Your order is recorded, <span id="doneName"></span></div>
+      <p style="color:var(--muted);font-size:14px;line-height:1.9">In the real version you would get a confirmation email here, and the full curriculum would open for you. In this demo you can go straight to the certificate and see your name on it.</p>
+      <div style="display:flex;gap:10px;justify-content:center;margin-top:18px;flex-wrap:wrap">
+        <a class="btn btn-primary btn-sm" href="certificate-en.html">See the certificate</a>
+        <a class="btn btn-ghost btn-sm" href="lesson-en.html">Back to the lesson</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="foot"><div class="wrap in">
+  <div>
+    <a class="brand" href="index-en.html" style="margin-bottom:12px">
+      <span class="mark">ب</span>
+      <span><span class="w">بصمة | BASMA</span><span class="s">Arabic for Non-Native Speakers</span></span>
+    </a>
+    <p>Arabic and Qur’anic courses for learners who don’t speak Arabic yet — and for the parents who follow along.</p>
+    <div class="langs">
+      <a href="checkout.html" data-lang="ar">العربية</a><span>·</span>
+      <a href="checkout-en.html" data-lang="en">English</a>
+    </div>
+  </div>
+  <div>
+    <a href="course-en.html">Reading Foundation</a>
+    <a href="course-en.html">Qur’an &amp; Tajweed</a>
+    <a href="course-en.html">Modern Standard Arabic</a>
+    <a href="course-en.html">Islamic Studies for Kids</a>
+  </div>
+  <div>
+    <a href="index-en.html#how">How it works</a>
+    <a href="course-en.html">Pricing</a>
+    <a href="#">For parents</a>
+    <a href="#">Contact us</a>
+  </div>
+  <div class="copy">© 2026 BASMA — Arabic for Non-Native Speakers. All rights reserved.</div>
+</div></footer>
+
+<script src="app.js"></script>
+</body>
+</html>
