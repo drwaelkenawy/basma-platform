@@ -333,8 +333,10 @@ h2{font-family:var(--ar);font-weight:800;font-size:clamp(23px,2.8vw,32px);line-h
 .foot .in{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:26px}
 .foot a{display:block;margin-bottom:8px;color:var(--ink-2)}
 .foot a:hover{color:var(--gold-2)}
-.foot .langs{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
-.foot .langs span{border:1px solid var(--line);border-radius:8px;padding:4px 9px;font-size:12px;color:var(--gold-2)}
+.foot .langs{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;align-items:center}
+.foot .langs a{border:1px solid var(--line);border-radius:8px;padding:4px 9px;font-size:12px;color:var(--ink-2)}
+.foot .langs a.on{background:rgba(201,161,90,.16);border-color:var(--gold);color:var(--gold-2)}
+.foot .langs span{color:var(--muted);font-size:12px}
 .copy{grid-column:1/-1;border-top:1px solid var(--line-2);margin-top:18px;padding-top:16px;font-size:12.5px}
 
 .crumb{font-size:13px;color:var(--muted);padding:22px 0 0}
@@ -454,3 +456,4 @@ html[dir="ltr"],html[dir="ltr"] body{direction:ltr}
 html[dir="ltr"] .cert .sig span[style]{text-align:start}
 .opt .t,.opt .d{display:block}
 .opt .t{margin-bottom:3px}
+html[dir="ltr"] .cert h2{font-size:clamp(22px,2.6vw,34px)}
