@@ -38,7 +38,7 @@ window.BASMA = (function () {
 
   const MODULES_EN = [
     { n: '01', title: 'Reading with the short vowels', lessons: [
-      { n: 1, t: 'Fathah, kasrah, dammah', tm: '14:02' },
+      { n: 1, t: 'Fatḥah, kasrah, ḍammah', tm: '14:02' },
       { n: 2, t: 'Sukūn and the silent letters', tm: '16:40' },
       { n: 3, t: 'Read your first line', tm: '15:18' },
       { n: 4, t: 'The definite article', tm: '19:20' } ] },
@@ -176,7 +176,7 @@ window.BASMA = (function () {
     { q: 'Which letter is pronounced from the deepest part of the throat?',
       opts: ['Hamzah', 'ʿAyn', 'Khāʾ'], correct: 0,
       why: 'Hamzah and hāʾ come from the deepest part of the throat, ʿayn and ḥāʾ from the middle, and ghayn and khāʾ from the nearest part.' },
-    { q: 'How many letters are there in the throat letters?',
+    { q: 'How many throat letters are there?',
       opts: ['Three', 'Six', 'Nine'], correct: 1,
       why: 'Six letters: hamzah, hāʾ, ʿayn, ḥāʾ, ghayn and khāʾ.' },
     { q: 'In «مِن رَّبِّهِمْ», what is the rule for the nūn sākinah before rāʾ?',
