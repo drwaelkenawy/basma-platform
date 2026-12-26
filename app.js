@@ -112,7 +112,7 @@ window.BASMA = (function () {
           <div class="fb" id="fb"></div>
           <div class="qact">
             <button class="btn btn-primary btn-sm" id="check">تحقّق من الإجابة</button>
-            <span class="score">النتيجة: ${score} / ${QUESTIONS.length}</span>
+            <span class="score">النتيجة: <span dir="ltr">${score} / ${QUESTIONS.length}</span></span>
           </div>
         </div>`;
       host.querySelectorAll('.op').forEach(el => el.addEventListener('click', () => {
@@ -146,7 +146,7 @@ window.BASMA = (function () {
       fb.innerHTML = (ok ? '<b>إجابة صحيحة.</b> ' : '<b>ليست الإجابة الصحيحة.</b> ') + Q.why;
       const btn = host.querySelector('#check');
       btn.textContent = (i === QUESTIONS.length - 1) ? 'أظهر النتيجة' : 'السؤال التالي';
-      host.querySelector('.score').textContent = 'النتيجة: ' + score + ' / ' + QUESTIONS.length;
+      host.querySelector('.score').innerHTML = 'النتيجة: <span dir="ltr">' + score + ' / ' + QUESTIONS.length + '</span>';
     }
 
     function next() {
