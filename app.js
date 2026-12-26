@@ -70,7 +70,7 @@ window.BASMA = (function () {
   ];
 
   const COURSE = {
-    title: IS_EN ? "Qur'an & Tajweed — Level 2" : 'القرآن الكريم والتجويد — المستوى الثاني',
+    title: IS_EN ? "Qur'an & Tajweed" : 'القرآن الكريم والتجويد',
     modules: IS_EN ? MODULES_EN : MODULES_AR
   };
 
