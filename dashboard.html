@@ -37,8 +37,8 @@
   <div class="dhead">
     <div>
       <span class="eyebrow">لوحة الطالب</span>
-      <h1>مساء الخير، سارة</h1>
-      <p>فاضل ١٦ درسًا على شهادة مسار القرآن والتجويد، والحصة المباشرة الجاية يوم الاثنين ٢٨ ديسمبر الساعة ٦:٠٠ م بتوقيت القاهرة.</p>
+      <h1 id="greet">مساء الخير، سارة</h1>
+      <p>باقٍ ١٦ درسًا على شهادة مسار القرآن والتجويد، والحصة المباشرة القادمة يوم الاثنين ٢٨ ديسمبر الساعة ٦:٠٠ م بتوقيت القاهرة.</p>
     </div>
     <div class="acts">
       <div class="dtabs">
@@ -50,9 +50,9 @@
 
   <div class="stats">
     <div class="stat"><div class="k">دروس مكتملة</div><div class="v">٨ <small>من ٢٤</small></div><div class="s">في مسار القرآن والتجويد</div></div>
-    <div class="stat"><div class="k">وقت المشاهدة</div><div class="v">١٤٠ <small>دقيقة</small></div><div class="s">٢س ٢٠د · آخر ٣٠ يومًا</div></div>
+    <div class="stat"><div class="k">وقت المشاهدة</div><div class="v">١٤٠ <small>دقيقة</small></div><div class="s">ساعتان و٢٠ دقيقة · آخر ٣٠ يومًا</div></div>
     <div class="stat"><div class="k">المشتريات</div><div class="v">٤ <small>عناصر</small></div><div class="s">٣ مسارات + حصص مباشرة</div></div>
-    <div class="stat"><div class="k">الشهادة القادمة</div><div class="v">٣٣٪</div><div class="s">فاضل ١٦ درسًا</div></div>
+    <div class="stat"><div class="k">الشهادة القادمة</div><div class="v">٣٣٪</div><div class="s">باقٍ ١٦ درسًا</div></div>
   </div>
 
   <div class="dgrid">
@@ -122,11 +122,11 @@
 
     <div class="side">
       <div class="card">
-        <div class="h"><b>الحصة المباشرة الجاية</b><span>حصص مباشرة</span></div>
+        <div class="h"><b>الحصة المباشرة القادمة</b><span>حصص مباشرة</span></div>
         <div class="kv">
           <div class="nm">
             <span class="datebox"><b>٢٨</b><span>ديسمبر</span></span>
-            <div><b>الإدغام — الجزء الثاني</b><i>مع مدرّس الحصة · ٦٠ دقيقة · حتى ٦ طلاب</i></div>
+            <div><b>الإدغام — الجزء الثاني</b><i>مع مدرّس الحصة · ٦٠ دقيقة · ٦ طلاب كحد أقصى</i></div>
           </div>
         </div>
         <div class="kv"><div class="nm"><div><b>الاثنين ٦:٠٠ م</b><i>بتوقيت القاهرة، GMT+2</i></div></div></div>
@@ -197,5 +197,13 @@
   <div class="copy">© ٢٠٢٦ منصة بصمة لتعليم الأعاجم (غير الناطقين باللغة العربية). جميع الحقوق محفوظة.</div>
 </div></footer>
 
+<script>
+(function () {
+  var h = new Date().getHours();
+  var g = (h >= 5 && h < 12) ? 'صباح الخير' : 'مساء الخير';
+  var el = document.getElementById('greet');
+  if (el) el.textContent = g + '، سارة';
+})();
+</script>
 </body>
 </html>

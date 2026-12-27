@@ -22,17 +22,7 @@
     try { localStorage.setItem(KEY, lang); } catch (e) {}
   }
 
-  // First visit: follow the browser language. Afterwards: follow the saved choice.
-  var choice = saved();
-  if (!choice) {
-    var nav = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
-    choice = nav.indexOf('ar') === 0 ? 'ar' : 'en';
-    if (choice !== (isEn ? 'en' : 'ar')) {
-      var target = isEn ? EN[file] : AR[file];
-      location.replace(target + location.search + location.hash);
-      return;
-    }
-  }
+  // Arabic is always the default. A visitor reaches English only by clicking the switch.
 
   function wire() {
     var links = document.querySelectorAll('[data-lang]');

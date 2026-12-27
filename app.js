@@ -2,6 +2,8 @@
 window.BASMA = (function () {
 
   const IS_EN = (document.documentElement.lang || 'ar').toLowerCase().indexOf('en') === 0;
+  const arDigits = v => String(v).replace(/[0-9]/g, d => '٠١٢٣٤٥٦٧٨٩'[+d]);
+  const D = v => IS_EN ? String(v) : arDigits(v);
 
   const MODULES_AR = [
     { n: '٠١', title: 'القراءة بالحركات القصيرة', lessons: [
@@ -112,9 +114,9 @@ window.BASMA = (function () {
     lessonLink: 'lesson-en.html',
     checkoutLink: 'checkout-en.html'
   } : {
-    lessonsN: n => n + ' دروس',
+    lessonsN: n => D(n) + ' دروس',
     free: 'مجاني',
-    qOf: (i, n) => 'السؤال ' + i + ' من ' + n,
+    qOf: (i, n) => 'السؤال ' + D(i) + ' من ' + D(n),
     check: 'تحقّق من الإجابة',
     next: 'السؤال التالي',
     showResult: 'أظهر النتيجة',
@@ -122,7 +124,7 @@ window.BASMA = (function () {
     pickFirst: 'اختر إجابة أولًا.',
     right: 'إجابة صحيحة.',
     wrong: 'ليست الإجابة الصحيحة.',
-    finished: (s, n) => 'أتممت التمرين — ' + s + ' من ' + n,
+    finished: (s, n) => 'أتممت التمرين — ' + D(s) + ' من ' + D(n),
     finishedNote: 'هذا تمرين تدريبي: يمكنك إعادته كما شئت، والدرس مفتوح لك دائمًا.',
     again: 'أعد التمرين',
     continueCourse: 'أكمل الدورة',
@@ -142,7 +144,7 @@ window.BASMA = (function () {
     host.innerHTML = COURSE.modules.map((m, i) => {
       const rows = m.lessons.map(l => `
         <a class="row" href="${lessonHref}">
-          <span class="num">${l.n}</span>
+          <span class="num">${D(l.n)}</span>
           <span class="t">${l.t}${l.n === 1 ? '<span class="free">' + S.free + '</span>' : ''}</span>
           <span class="tm">${l.tm}</span>
         </a>`).join('');
@@ -211,7 +213,7 @@ window.BASMA = (function () {
           <div class="fb" id="fb"></div>
           <div class="qact">
             <button class="btn btn-primary btn-sm" id="check">${S.check}</button>
-            <span class="score">${S.score}<span dir="ltr">${score} / ${QUESTIONS.length}</span></span>
+            <span class="score">${S.score}<span dir="ltr">${D(score)} / ${D(QUESTIONS.length)}</span></span>
           </div>
         </div>`;
       host.querySelectorAll('.op').forEach(el => el.addEventListener('click', () => {
@@ -245,7 +247,7 @@ window.BASMA = (function () {
       fb.innerHTML = '<b>' + (ok ? S.right : S.wrong) + '</b> ' + Q.why;
       const btn = host.querySelector('#check');
       btn.textContent = (i === QUESTIONS.length - 1) ? S.showResult : S.next;
-      host.querySelector('.score').innerHTML = S.score + '<span dir="ltr">' + score + ' / ' + QUESTIONS.length + '</span>';
+      host.querySelector('.score').innerHTML = S.score + '<span dir="ltr">' + D(score) + ' / ' + D(QUESTIONS.length) + '</span>';
     }
 
     function next() {

@@ -312,6 +312,7 @@ h2{font-family:var(--ar);font-weight:800;font-size:clamp(23px,2.8vw,32px);line-h
 .track:hover{border-color:var(--line);transform:translateY(-2px)}
 .track h3{font-size:19px;font-weight:800}
 .track .ar{font-family:var(--ar-q);font-size:15px;color:var(--muted);margin-top:4px}
+html[lang="ar"] .track .ar{display:none}
 .track p{font-size:14px;line-height:1.8;color:var(--ink-2)}
 .track .foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:12px;border-top:1px solid var(--line-2)}
 .track .price{font-family:var(--display);font-weight:800;font-size:20px;color:var(--gold-2)}
